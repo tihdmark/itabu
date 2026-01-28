@@ -1,0 +1,45 @@
+{
+  "spec_version": "1.1.0",
+  "output_id": "out_cd54bf7f-652e-4723-ba32-44600d0ac401",
+  "created_at": "2026-01-27T08:40:03.396Z",
+  "status": "error",
+  "segments": [],
+  "errors": [
+    {
+      "code": "cee.err.request.auth_failed",
+      "message": "No cookie auth credentials found",
+      "retriable": false
+    }
+  ],
+  "audit": {
+    "audit_version": "2.0.2",
+    "rules_version": "1.0.0",
+    "iface_version": "1.1.0",
+    "codes_version": "1.0.2",
+    "result": "pass",
+    "checks": [
+      {
+        "id": "B-06",
+        "level": "L1",
+        "result": "pass",
+        "notes": "Prompt gate passed (no refusal tokens).",
+        "references": [
+          "CEE-CORE-BL",
+          "CEE-QA-AUDIT:5.2"
+        ]
+      },
+      {
+        "id": "L0",
+        "level": "L0",
+        "result": "pass",
+        "notes": "Structural + codes validation passed.",
+        "references": [
+          "CEE-OUT-IFACE",
+          "CEE-OUT-CODES",
+          "CEE-QA-AUDIT:5.1"
+        ]
+      }
+    ],
+    "generated_at": "2026-01-27T08:40:03.398Z"
+  }
+}

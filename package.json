@@ -1,0 +1,19 @@
+{
+  "name": "newvoiceai",
+  "version": "1.0.0",
+  "description": "GLOBAL PRODUCT VOICE ENGINE (GPVE) specs + local validation tooling.",
+  "private": true,
+  "scripts": {
+    "validate": "node tools/coe-validate.mjs",
+    "validate:examples": "node tools/validate-examples.mjs",
+    "generate:text": "node tools/coe-generate-text.mjs",
+    "draft:content": "node tools/gpve-draft-content.mjs",
+    "regression": "node tools/run-regression.mjs",
+    "regression:stage3": "node tools/run-regression-stage3.mjs",
+    "regression:live": "node tools/run-regression-live.mjs"
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1"
+  }
+}
